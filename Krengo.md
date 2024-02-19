@@ -1,5 +1,3 @@
-# Krengo
-
 ## Country Info
 
 Tag: Z10<br>
